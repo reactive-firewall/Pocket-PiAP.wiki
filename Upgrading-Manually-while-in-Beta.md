@@ -1,0 +1,21 @@
+# Upgrading from the Console
+
+Console access is needed to upgrade at this time.
+
+1. Log in to the `Pocket PiAP` Command Line Console (`ssh`, physical login, etc.)
+
+2. Upgrade in a single line:
+```bash
+curl -fsSL --tlsv1.2 --url https://raw.githubusercontent.com/reactive-firewall/Pocket-PiAP/stable/upgrade.sh 2>/dev/null | sudo bash -s
+```
+If you have not done so already you will need to enter your password for sudo when prompted.
+
+3. Wait for the script to complete
+
+## Now Wait
+The script will output a clear message when it is complete.
+
+Example on Success:
+```plain
+[DONE] SCRIPT IS NOW DONE.
+```
