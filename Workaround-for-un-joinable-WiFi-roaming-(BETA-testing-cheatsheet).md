@@ -76,7 +76,7 @@ Caveat: This may need to be run twice to commit changes
 ---
 Testing if it worked:
 - try a system restart
-- wait 15 minutes and check if it reset to the previous settings or keep the new?
-- any unexpected results?
+- wait 15 minutes and check if it reset to the previous settings or kept the new configuration?
+- any unexpected results? report these please.
 ---
-OPTIONAL: Please consider submitting console logs if this was helpful so I can possibly support new kinds of wifi in the future (note console contains sensitive info like passwords in this case, so best if you redact those first)
+OPTIONAL: Please consider submitting console logs if this was helpful so I can possibly support new configurations of wifi in the future (note console contains sensitive info like passwords in this case, so it is best if you redact those first)
