@@ -2,6 +2,13 @@
 
 As you can see there is not much here ... yet
 
+# Road-map for Wiki:
+- add recommended parts list (need to test a lot m ore antennae)
+- add DIY assembly instructions (once the process is easier and repeatable)
+- add hacking rules of engagement (security is usually only as good as its testing)
+- add FAQ
+- add basic UI overview documentation
+
 # Links:
 - [README](https://www.github.com/reactive-firewall/Pocket-PiAP/blob/stable/README.md)
 - [LICENSE](https://www.github.com/reactive-firewall/Pocket-PiAP/blob/stable/LICENSE.rst)
