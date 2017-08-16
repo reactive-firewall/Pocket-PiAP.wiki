@@ -12,10 +12,13 @@ If you have not done so already you will need to enter your password for sudo wh
 
 3. Wait for the script to complete
 
-## Now Wait
-The script will output a clear message when it is complete.
+## Now Wait 🕛
+The script will output a clear status message when it is complete.
 
 Example on Success:
 ```plain
 [DONE] SCRIPT IS NOW DONE.
 ```
+
+# Submitting logs for debugging
+During the Beta sometimes the upgrade will fail. If this happens please send the logs to reactive-firewall+bug@gmail.com to aid in bug fixes.
