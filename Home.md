@@ -3,7 +3,7 @@
 As you can see there is not much here ... yet
 
 # Road-map for Wiki:
-- add recommended parts list (need to test a lot m ore antennae)
+- add recommended parts list (need to test a lot more antennae)
 - add DIY assembly instructions (once the process is easier and repeatable)
 - add hacking rules of engagement (security is usually only as good as its testing)
 - add FAQ
