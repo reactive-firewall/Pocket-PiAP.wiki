@@ -4,6 +4,8 @@
 [![Build Status](https://travis-ci.org/reactive-firewall/Pocket-PiAP.svg?branch=stable)](https://travis-ci.org/reactive-firewall/Pocket-PiAP)
 [![Code Coverage](https://codecov.io/gh/reactive-firewall/Pocket-PiAP/branch/stable/graph/badge.svg)](https://codecov.io/gh/reactive-firewall/Pocket-PiAP)
 
+[![Maintainability](https://api.codeclimate.com/v1/badges/484ad0248e35a9e0c95c/maintainability)](https://codeclimate.com/github/reactive-firewall/Pocket-PiAP/maintainability)
+
 ### Dependencies:
 
 #### ![Pocket-PiAP Python Tools](https://img.shields.io/badge/Pocket%20PiAP-Python%20Tools-fc22be.svg)
