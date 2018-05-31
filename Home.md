@@ -6,7 +6,7 @@ As you can see there is not much here ... yet
 - add recommended parts list (need to test a lot more antennae)
 - add DIY assembly instructions (once the process is easier and repeatable)
 - add hacking rules of engagement (security is usually only as good as its testing)
-- add FAQ
+- add [FAQ](https://github.com/reactive-firewall/Pocket-PiAP/wiki/FAQ)
 - add basic UI overview documentation
 
 # Links:
