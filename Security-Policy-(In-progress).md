@@ -1,34 +1,32 @@
-### _Paranoia is a virtue_
+## _Paranoia is a virtue_
 
 In security perfection is rarely possible and almost certainly not practical. Defensive security comes down to risk management. `Pocket PiAP` is designed to _aspire_ to the following approach:
 
-#### 1. `Pocket PiAP` aims to protect:
+### 1. `Pocket PiAP` aims to protect:
 
-##### itself
-
-###### * System Resources
+#### A. itself
+- System Resources _(SR)_
 _(Get your hand out of my `Pocket`)_
-###### * System Connectivity
+- System Connectivity _(SC)_
 _(Wearing camo and serving human overlords does not mean registering for the bot-net draft)_
-###### * System Data
+- System Data _(SD)_
 _(Like a bag of water, `Pockets` are no good with lots of holes)_
 
-##### Its clients
-
-###### * Network Demarcation
+#### B. Its clients
+- Network Demarcation _(ND)_
 _(Pay no attention to the system behind the `pocket`)_
-###### * Network Trust
+- Network Trust _(NT)_
 _(`pockets` should not set your pants on fire with lies)_
-###### * Client Data
+- Client Data _(CD)_
 _(No one likes a pick-`pocket`)_
 
-##### Their Interests
+#### C. Their Interests
 
-###### * User Dignity
+- User Dignity _(UD)_
 _(Security should be ethical)_
-###### * Entropy
+- Entropy _(RNG)_
 _(Seriously how secure is your first guess?)_
-###### * Usability
+- Usability _(UI)_
 _(Security should be used)_
 
 #### 2. `Pocket PiAP` is thus threatened:
