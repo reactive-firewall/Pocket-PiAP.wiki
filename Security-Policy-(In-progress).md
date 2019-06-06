@@ -29,7 +29,7 @@ _(Seriously how secure is your first guess?)_
 - Usability _(UI)_
 _(Security should be used)_
 
-#### 2. `Pocket PiAP` is thus threatened:
+### 2. `Pocket PiAP` is thus threatened:
 
 ##### Directly...
 
@@ -81,9 +81,32 @@ _(Security should be used)_
  - any successful social engineering of clients (user failure)
  - the unenumerated unknown (that which is not known to be unknown)
 
-#### 3. `Pocket PiAP` Risk assessment:
+### 3. `Pocket PiAP` Risk assessment:
 
-##### ... TO DO ...
+unacceptable risks:
+infection
+dos*
+hijacking
+unauthorized access*
+data loss*
+data leak
+data corruption
+intrusion
+side-channel*
+rouge access points*
+redirection*
+spoofing*
+
+acceptable risks:
+theft
+data theft*
+spoofing*
+treachery
+abuse
+broken clients
+cas fortuit
+data loss
+meta threats
 
 ##### 1. Cryptographic Algorithm choices:
 
@@ -92,6 +115,20 @@ _(Security should be used)_
 1.1 `Curve25519` is the default Eliptic-curve algorithm to be used by `Pocket PiAP` to defeat integer factorization attacks.
  a. Due to findings that some Eliptic-curve algorithms are known to be insecure [SafeCurves] only likely secure algorithms shall be selected for use by `Pocket PiAP` to protect it's data in transit.
  b. diversity of use with regards to Eliptic-curve algorithms to promote defense in depth is still encouraged.
- c. Eliptic-curve algorithms used for cryptography or `ECC` must meet both ECDLP security and ECC security criteria to be considered theoreticly secure for use by `Pocket PiAP`.
+ c. Eliptic-curve algorithms used for cryptography or `ECC` must meet both ECDLP security and ECC security criteria to be considered theoretically secure for use by `Pocket PiAP`.
 
+### 5. Appendix
+
+#### C. Common Weakness Enumeration Default Mapping of PiAP Security Advisory IDs
+
+
+[SA-ASR]: https://cwe.mitre.org/data/definitions/399.html (CWE-399: Resource Management Errors)
+[SA-ASC]: https://cwe.mitre.org/data/definitions/417.html (CWE-417: Channel and Path Errors)
+[SA-ASD]: https://cwe.mitre.org/data/definitions/199.html (CWE-119: Information Management Errors)
+[SA-BND]: https://cwe.mitre.org/data/definitions/653.html (CWE-653: Insufficient Compartmentalization)
+[SA-BNT]: https://cwe.mitre.org/data/definitions/654.html (CWE-654: Reliance on a Single Factor in a Security Decision)
+[SA-BCD]: https://cwe.mitre.org/data/definitions/200.html (CWE-200: Information Exposure)
+[SA-CUD]: https://cwe.mitre.org/data/definitions/671.html (CWE-671: Lack of Administrator Control over Security)
+[SA-CRNG]: https://cwe.mitre.org/data/definitions/330.html (CWE-330: Use of Insufficiently Random Values)
+[SA-CUI]: https://cwe.mitre.org/data/definitions/655.html (CWE-655: Insufficient Psychological Acceptability)
 [SafeCurves]: https://safecurves.cr.yp.to (Daniel J. Bernstein and Tanja Lange. SafeCurves: choosing safe curves for elliptic-curve cryptography. https://safecurves.cr.yp.to, accessed June 23 2017)
