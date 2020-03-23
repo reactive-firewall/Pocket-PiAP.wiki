@@ -9,7 +9,7 @@ Console access is needed to upgrade at this time.
 _(Copy-paste this into your favorite terminal app.)_
 ```bash
 #sudo echo "user can sudo test" 
-curl -fsSL --tlsv1.2 --url https://raw.githubusercontent.com/reactive-firewall/Pocket-PiAP/stable/upgrade.sh 2>/dev/null 3>/dev/null | sudo bash -s
+sudo bash <(curl -fsL --tlsv1.2 --url https://raw.githubusercontent.com/reactive-firewall/Pocket-PiAP/stable/upgrade.sh 2>/dev/null 3>/dev/null)
 ```
 If you have not done so already you will need to enter your password for sudo when prompted.
 
